@@ -1,0 +1,101 @@
+<!-- Basic structure -->
+<!DOCTYPE html>
+<html>
+<head>
+	<title>My First Webpage</title>
+	<meta charset="UTF-8">
+	<meta name="description" content="This is my first HTML page.">
+	<meta name="keywords" content="HTML, beginner, web development">
+	<meta name="author" content="Charles Matthew Enot">
+	<style>
+		body { font-family: Arial, sans-serif; background-color: #C0C0C0; }
+		h1 { color: black; }
+		p { line-height: 1.5; }
+		.highlight { background-color: grey; }
+	</style>
+	<script>
+		function greet() {
+			alert("Hello! Welcome to my page.");
+		}
+	</script>
+</head>
+<body onload="greet()">
+
+<!-- Formatting Text -->
+	<h1>Welcome to My First Webpage</h1>
+	<p><b>Hello</b> <i>World</i>!</p>
+	<p class="highlight">Color Experimentation.</p>
+
+<!-- Create a List -->
+	<h2>Favorite Video Games</h2>
+	<ul>
+		<li>Subnautica</li>
+		<li>Ultrakill</li>
+		<li>Valorant</li>
+	</ul>
+	<h2>Hobbies</h2>
+	<ol>
+		<li>Workout</li>
+		<li>Swim</li>
+		<li>Playing videogames</li>
+	</ol>
+<!-- Add an Anchor (Link)-->
+	<p>Visit <a href="https://www.facebook.com/SuperSpicyMatt" target="_blank">My Profile</a> for more
+info.</p>
+
+<!-- Add Multimedia -->
+	<h2>My Favorite Song</h2>
+	<audio controls>
+		<source src="Psychosocial.mp3" type="audio/mpeg">
+		Your browser does not support the video tag.
+	</audio>
+	<h2>My Favorite Movie Scene</h2>
+	<video width="320" height="240" controls>
+		<source src="movie.mp4" type="video/mp4">
+		Your browser does not support the video tag.
+	</video>
+	<h2>My Favorite Picture</h2>
+	<img src="car.jpg" alt="A goofy looking cat" width="300">
+
+<!-- Using <div> and <span> -->
+	<div style="border:1px solid #000; padding:10px; margin-top:10px;">
+		<p><span style="color:red;">goofy</span> looking <span
+style="font-weight:bold;">car</span>.</p>
+	</div>
+
+<!-- Using a Table -->
+	<h2>Class Schedule</h2>
+	<table border="1" cellpadding="5">
+		<tr>
+			<th>Day</th>
+			<th>Subject</th>
+		</tr>
+		<tr>
+			<td>Monday</td>
+			<td>Web Systems and Technologies Lec(10:00-11:00)</td>
+		</tr>
+		<tr>
+			<td>Wednesday</td>
+			<td>Web Systems and Technologies Lec(10:00-11:00)</td>
+		</tr>
+		<tr>
+			<td>Thursday</td>
+			<td>Web Systems and Technologies Lab(1:00-4:00)</td>
+		</tr>
+	</table>
+
+<!-- Creating a Form -->
+	<h2>Contact Me</h2>
+	<form>
+		<label for="name">Name:</label>
+		<input type="text" id="name" name="name"><br><br>
+		<label for="email">Email:</label>
+		<input type="email" id="email" name="email"><br><br>
+		<label for="message">Message:</label><br>
+		<textarea id="message" name="message"></textarea><br><br>
+		<input type="submit" value="Send">
+	</form>
+
+<!-- Close the Tags -->
+</body>
+</html>
